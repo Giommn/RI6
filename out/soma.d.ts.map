@@ -1,0 +1,1 @@
+{"version":3,"file":"soma.d.ts","sourceRoot":"","sources":["../src/soma.ts"],"names":[],"mappings":"AAAA,OAAO,OAAO,MAAM,cAAc,CAAC;AAEnC,MAAM,CAAC,OAAO,OAAO,IAAK,SAAQ,OAAO;IAC9B,QAAQ,CAAC,OAAO,EAAE,MAAM,EAAE,OAAO,EAAE,MAAM,GAAG,MAAM;CAG5D"}

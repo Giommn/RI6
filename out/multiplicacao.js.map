@@ -1,0 +1,1 @@
+{"version":3,"file":"multiplicacao.js","sourceRoot":"","sources":["../src/multiplicacao.ts"],"names":[],"mappings":"AAAA,OAAO,OAAO,MAAM,cAAc,CAAC;AAEnC,MAAM,CAAC,OAAO,OAAO,aAAc,SAAQ,OAAO;IACvC,QAAQ,CAAC,OAAe,EAAE,OAAe;QAC5C,OAAO,OAAO,GAAG,OAAO,CAAA;IAC5B,CAAC;CACJ"}

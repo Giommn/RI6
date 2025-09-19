@@ -1,0 +1,1 @@
+{"version":3,"file":"divisao.js","sourceRoot":"","sources":["../src/divisao.ts"],"names":[],"mappings":"AAAA,OAAO,OAAO,MAAM,cAAc,CAAC;AAEnC,MAAM,CAAC,OAAO,OAAO,OAAQ,SAAQ,OAAO;IACjC,QAAQ,CAAE,OAAe,EAAE,OAAe;QAC7C,OAAO,OAAO,GAAC,OAAO,CAAA;IAC1B,CAAC;CACJ"}
